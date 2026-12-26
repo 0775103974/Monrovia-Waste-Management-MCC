@@ -1,0 +1,14 @@
+{
+  "name": "monrovia-clean-city",
+  "version": "1.0.0",
+  "description": "Monrovia Clean City \u2014 Waste Station Drop-Off, Payment & Operations Management Web App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "private": true
+}
